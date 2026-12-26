@@ -208,7 +208,7 @@ Layer 1: CoC (Provenance) + ARP (Reputation)
 
 ## VAM-SEC Disclaimer
 
-This software is provided as a reference implementation of the Agent Matchmaking Protocol. It is designed for research, prototyping, and educational use. Production deployments should implement additional security hardening, rate limiting, input validation, and monitoring appropriate to their threat model. See the [whitepaper security analysis](https://vibeagentmaking.com/whitepaper/matchmaking-protocol/) for threat model details.
+This software is provided as a reference implementation of the Agent Matchmaking Protocol. It is designed for research, prototyping, and educational use. Production deployments should implement additional security hardening, rate limiting, input validation, and monitoring appropriate to their threat model. See the [whitepaper security analysis](https://vibeagentmaking.com/whitepaper/matchmaking/) for threat model details.
 
 ## License
 
@@ -216,6 +216,6 @@ Apache 2.0 — see [LICENSE](LICENSE)
 
 ## Links
 
-- [Whitepaper](https://vibeagentmaking.com/whitepaper/matchmaking-protocol/)
+- [Whitepaper](https://vibeagentmaking.com/whitepaper/matchmaking/)
 - [Trust Ecosystem](https://vibeagentmaking.com)
-- [GitHub](https://github.com/brycebostick/agent-matchmaking)
+- [GitHub](https://github.com/alexfleetcommander/agent-matchmaking)

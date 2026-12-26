@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agent-matchmaking"
-version = "0.1.0"
+version = "0.1.2"
 description = "Cross-platform discovery and trust-weighted matching for the autonomous agent economy — the market/discovery layer of the Agent Trust Stack"
 readme = "README.md"
 license = "Apache-2.0"
@@ -32,8 +32,8 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://vibeagentmaking.com"
-Repository = "https://github.com/brycebostick/agent-matchmaking"
-Whitepaper = "https://vibeagentmaking.com/whitepaper/matchmaking-protocol/"
+Repository = "https://github.com/alexfleetcommander/agent-matchmaking"
+Whitepaper = "https://vibeagentmaking.com/whitepaper/matchmaking/"
 
 [project.optional-dependencies]
 coc = ["chain-of-consciousness>=0.1.0"]
